@@ -1,0 +1,17 @@
+title: "[Governance]: "
+labels: ["kind:governance", "needs-discussion"]
+body:
+  - type: textarea
+    id: topic
+    attributes:
+      label: Governance topic
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decision needed

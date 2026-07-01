@@ -1,0 +1,28 @@
+name: Documentation improvement
+description: Suggest an improvement to documentation.
+title: "[Docs]: "
+labels: ["kind:documentation", "status:triage"]
+body:
+  - type: textarea
+    id: page
+    attributes:
+      label: Page or file
+      description: Which document should be improved?
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current content
+      description: What is unclear, missing or outdated?
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Why is this improvement useful?

@@ -1,0 +1,32 @@
+name: Governance proposal
+description: Propose a governance, process or policy change.
+title: "[Governance]: "
+labels: ["kind:governance", "status:triage", "needs-discussion"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What governance change are you proposing?
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Why is this change needed?
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Expected impact
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and cautions
+      description: Include legal, financial, community or conflict-of-interest risks.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

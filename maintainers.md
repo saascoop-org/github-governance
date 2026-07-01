@@ -10,9 +10,9 @@ Maintainers protect the integrity, quality and continuity of the SaaSCoop open s
 
 Initial maintainers may include:
 
-- Renan Oliveira Andrade
-- Talita
-- Cauê
+- Renan Oliveira Andrade (https://github.com/axlrn)
+- Talita Nepomuceno Fraga Pereira (https://github.com/talitafragaaa-ops)
+- Felipe Cauê Fraga Carneiro (https://github.com/FelipeCaue)
 
 This list should be updated as the organization evolves.
 

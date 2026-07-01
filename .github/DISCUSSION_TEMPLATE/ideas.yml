@@ -1,0 +1,18 @@
+title: "[Idea]: "
+labels: ["kind:feature", "needs-discussion"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What would you like SaaSCoop to consider?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+  - type: textarea
+    id: community
+    attributes:
+      label: Community relevance

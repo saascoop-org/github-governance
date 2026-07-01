@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest a new feature or improvement.
+title: "[Feature]: "
+labels: ["kind:feature", "status:triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem should this feature solve?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe your proposed solution.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Benefits
+      description: Who benefits from this feature?
+  - type: textarea
+    id: drawbacks
+    attributes:
+      label: Possible drawbacks
+      description: Are there any risks, costs or trade-offs?
+  - type: textarea
+    id: impact
+    attributes:
+      label: Community impact
+      description: How does this help the SaaSCoop community?
